@@ -1,0 +1,8 @@
+# Versions used for the published smoke test on Python 3.11 and Apple Silicon.
+mlx==0.32.0
+mlx-vlm==0.6.8
+mlx-lm==0.31.3
+transformers==5.17.0
+huggingface-hub==1.32.0
+pypdfium2==5.13.0
+pillow==12.3.0

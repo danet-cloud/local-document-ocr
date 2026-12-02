@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+skill_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+python_bin="$skill_dir/.runtime/venv/bin/python3"
+if [[ ! -x "$python_bin" ]]; then
+    printf 'Run ./setup.sh from the Local Document OCR skill folder first.\n' >&2
+    exit 2
+fi
+exec "$python_bin" -I -B "$skill_dir/scripts/ocr_document.py" "$@"
